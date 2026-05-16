@@ -1,1 +1,31 @@
 Pets configuration examples.
+
+This directory contains sample pet files demonstrating various use cases:
+
+cron/
+  certbot    - Let's Encrypt certificate renewal cron job
+  mdadm      - RAID monitoring cron job
+
+docker/
+  docker-compose.yml - Deploy a docker-compose stack (nginx + redis)
+
+git/
+  gitconfig  - System-wide git configuration with sensible defaults
+
+ssh/
+  sshd_config    - SSH daemon configuration with key-only auth
+  user_ssh_config - User SSH client configuration
+
+ssmtp/
+  ssmtp.conf  - Simple SMTP relay configuration
+  revaliases  - Reverse aliases for outgoing mail
+
+sudo/
+  sudoers     - Sudo configuration
+  sudo_group  - Sudo group membership
+
+systemd/
+  backup.service - Systemd service unit for scheduled backups
+  backup.timer   - Systemd timer for daily backup execution
+
+vimrc - Vim editor configuration

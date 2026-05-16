@@ -1,0 +1,19 @@
+# pets: destfile=/etc/systemd/system/backup.service, owner=root, group=root, mode=0644
+# pets: post=/bin/systemctl daemon-reload
+#
+# Example: A systemd service unit for scheduled backups
+# Use with backup.timer to run backups on a schedule
+
+[Unit]
+Description=System backup service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/backup.sh
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

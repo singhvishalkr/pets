@@ -1,0 +1,16 @@
+# pets: destfile=/etc/systemd/system/backup.timer, owner=root, group=root, mode=0644
+# pets: post=/bin/systemctl daemon-reload
+# pets: post=/bin/systemctl enable --now backup.timer
+#
+# Example: A systemd timer to trigger daily backups at 3am
+
+[Unit]
+Description=Run backup daily
+
+[Timer]
+OnCalendar=*-*-* 03:00:00
+Persistent=true
+RandomizedDelaySec=1800
+
+[Install]
+WantedBy=timers.target

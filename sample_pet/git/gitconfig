@@ -1,0 +1,26 @@
+# pets: destfile=/etc/gitconfig, owner=root, group=root, mode=0644
+# pets: package=git
+#
+# Example: System-wide git configuration
+# Sets sensible defaults for all users on the system
+
+[init]
+    defaultBranch = main
+
+[core]
+    autocrlf = input
+    editor = vim
+
+[pull]
+    rebase = true
+
+[push]
+    default = current
+    autoSetupRemote = true
+
+[alias]
+    st = status
+    co = checkout
+    br = branch
+    ci = commit
+    lg = log --oneline --graph --decorate
